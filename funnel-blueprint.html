@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint - For UpFlip - AG1</title>
+<meta name="description" content="Funnel Blueprint - built for UpFlip by AG1 Consulting.">
+<meta property="og:title" content="Funnel Blueprint - For UpFlip">
+<meta property="og:description" content="Part of the four-piece funnel plan built for UpFlip by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://andrei170.github.io/ag1-assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For UpFlip - AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>UpFlip - Funnel Blueprint</h1>
+  </header>
+
+  
+<p><strong>Built for:</strong> Sergei Belous (CEO), UpFlip
+<strong>Date:</strong> 2026-05-18
+<strong>Scope:</strong> The current funnel, the target funnel, the four pieces sequenced, what sits where post-install. Architectural reference for the build team.</p>
+<hr />
+<h2>The principle</h2>
+<p>The four pieces sit ON TOP of the existing UpFlip stack. The Academy stays. The 10-Day Launch Plan stays. The 30+ niche programs stay where they are, taught by the same operators. The YouTube channel, the podcast, the Instagram cadence, the LinkedIn presence all stay in place. The four pieces patch the gaps between the 700K+ YouTube subscribers, the ~139K Instagram followers, the 188+ podcast episodes, and the buy decision underneath them.</p>
+<hr />
+<h2>The current funnel (publicly observable, 2026-05-18)</h2>
+<pre><code>   YouTube (700K+)        Instagram (~139K)        Podcast (188+ eps)        LinkedIn
+        |                       |                         |                      |
+        +-----------+-----------+-------------------------+----------------------+
+                    |
+                    v
+              upflip.com homepage
+              (static hero, programs grid, join button)
+                    |
+        +-----------+------------+
+        |                        |
+        v                        v
+   10-Day Launch Plan         Academy join card
+   (free, email opt-in)       ($49.75/mo locked yearly)
+        |                        |
+        v                        v
+   Generic email nurture     Academy member
+   (one downstream for all)  (open-enrolment, no upgrade tier above)
+        |                        |
+        +-----------+------------+
+                    |
+                    v
+              Generic post-purchase nurture
+              (no buyer-tier segmentation observable on the public surface)
+</code></pre>
+<p><strong>Where the funnel leaks:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Leak point</th>
+<th>What is missing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top of upflip.com homepage</td>
+<td>No pre-sell VSL above the Academy join card or the 10-Day Launch Plan opt-in</td>
+</tr>
+<tr>
+<td>Between visitor and 30+ programs grid</td>
+<td>No readiness scorecard, no routing logic - visitor self-selects across 30+ niches on a static page</td>
+</tr>
+<tr>
+<td>Above the Academy tier</td>
+<td>No application-gated cohort tier - the most-qualified Academy members have no upgrade path inside the UpFlip ecosystem</td>
+</tr>
+<tr>
+<td>Underneath buyer events</td>
+<td>No segmented welcome flow per buyer tier - 10-Day Launch Plan opt-in, Academy member, and (post-install) Operator Cohort applicant all route to the same generic downstream</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>The target funnel (post four-piece install)</h2>
+<pre><code>   YouTube (700K+)        Instagram (~139K)        Podcast (188+ eps)        LinkedIn
+        |                       |                         |                      |
+        +-----------+-----------+-------------------------+----------------------+
+                    |
+                    v
+              upflip.com homepage
+              (5-7 minute VSL hero in the operator-to-operator register)        &lt;&lt; PIECE 01
+                    |
+                    v
+              Readiness scorecard                                                &lt;&lt; PIECE 02
+              (90 seconds, 10 questions, routed readout per persona)
+                    |
+        +-----------+-----------+--------------------+
+        |                       |                    |
+        v                       v                    v
+   10-Day Launch Plan       Academy join card    Operator Cohort                 &lt;&lt; PIECE 03
+   (free, tagged by         ($49.75/mo locked    application-gated landing
+    niche + readiness)      yearly, tagged by    (Typeform application,
+                            scorecard band)      capped cohort cycles)
+        |                       |                    |
+        v                       v                    v
+   Free-tier welcome        Academy welcome      Cohort applicant welcome        &lt;&lt; PIECE 04
+   flow (tagged by          flow (tagged by      flow (auto-confirm, manual
+   niche-of-origin,         scorecard band,      review window, approval
+   source-tagged by         routes to first       or routing email)
+   content-origin)          relevant course)
+        |                       |                    |
+        v                       v                    v
+   Day 30 nurture            Day 30 nurture       Day 30 nurture
+   (Academy invite          (cohort application  (cohort alumni surface
+   framed operator-to-      invite once first    OR Academy backstop
+   operator)                course completed)    for cohort-rejected)
+</code></pre>
+<hr />
+<h2>The four pieces, sequenced on the install</h2>
+<h3>Piece 01 - The 5-7 minute pre-sell VSL on upflip.com</h3>
+<p><strong>Sits where:</strong> Homepage hero. Also embedded above the Academy join card and above the 10-Day Launch Plan opt-in.</p>
+<p><strong>The gap it patches:</strong> 700K+ YouTube subscribers, ~139K IG followers, 188+ podcast episodes all route to upflip.com today. The homepage hero is a static section card layout. The operator-to-operator voice that built the YouTube channel does not appear above the Academy join card. The 700K+ viewer who clicks through from a Cristobal Mondragon cleaning interview lands on a generic shop layout, not on the same register they just watched.</p>
+<p><strong>The fix:</strong> Filmed in the same operator-to-operator interview register as the YouTube channel. Sergei or Ryan Atkinson on camera. Walks the visitor through what the Academy is, who teaches inside it, what the 10-Day Launch Plan is, and which course to start with. Embedded on three surfaces. Single film day. The post-VSL CTA routes to the scorecard (Piece 02) or to the Academy join page directly.</p>
+<p><strong>Built by AG1:</strong> Script, direction, cut, embed, caption set, post-VSL CTA wiring, view-completion event tracking. Surface lock with the UpFlip team on day one.</p>
+<p><strong>Day-by-day:</strong> Day 1-3 brand voice calibration + script v1 + cohort name + price band lock. Day 4-7 film day + cut. Day 8-10 embed live on three surfaces.</p>
+<hr />
+<h3>Piece 02 - The 90-second readiness scorecard</h3>
+<p><strong>Sits where:</strong> Hero of upflip.com (as the primary post-VSL CTA). Also embedded on the Instagram link-in-bio surface, the podcast show-note links, and the YouTube end-screen.</p>
+<p><strong>The gap it patches:</strong> The Academy hosts 30+ niche business programs. The visitor lands on the programs grid and self-selects across 30+ options with no quiz step. The 10-Day Launch Plan opt-in captures email at the top but does not route by niche, capital, time-to-commit, or operator-state.</p>
+<p><strong>The fix:</strong> 10 questions across niche / capital / time / experience / primary bottleneck. Scoring algorithm. Routing rules per band. Three-line bottleneck readout per persona. Email capture at the top of the scorecard, tagged by niche track, capital band, time-to-commit, and operator-state. Three score bands route to three destinations: free 10-Day Launch Plan (cold), Academy membership (warm), Operator Cohort application (hot).</p>
+<p><strong>Built by AG1:</strong> Question logic, scoring algorithm, routing rules, bottleneck readouts in the operator-to-operator register, email tagging on the ESP, on-page embed across the surfaces above.</p>
+<p><strong>Day-by-day:</strong> Day 1-3 question logic + scoring + routing rules. Day 4-7 scorecard live on staging + readout copy locked. Day 8-10 scorecard public + embedded on upflip.com hero and IG link-in-bio.</p>
+<hr />
+<h3>Piece 03 - The application-gated Operator Cohort above the Academy</h3>
+<p><strong>Sits where:</strong> Dedicated landing surface (the landing-page.html sample is included in this hub). Routed from the top score band of Piece 02. Linked from the YouTube end-screen for the founder-track and behind-the-scenes videos. Mentioned in the Academy member welcome sequence at the 30-day mark (gated on first-course completion).</p>
+<p><strong>The gap it patches:</strong> The Academy is open-enrolment at the locked annual rate. The most-qualified Academy members have no upgrade tier inside the UpFlip ecosystem. They graduate the Academy and either stay at the membership level or look elsewhere. Every peer at UpFlip's audience scale has productised a tier above their membership. UpFlip has not.</p>
+<p><strong>The fix:</strong> The UpFlip Operator Cohort. Application-gated via Typeform. Capped at 12-20 operators per cycle. Quarterly or semi-quarterly cadence. Mid-tier mentorship pricing band above the Academy line (locked on day one with the UpFlip team). Format: 8-12 weeks of structured cohort work, weekly group calls, optional 2-day in-person at an UpFlip-network event or at one of the active operators' facilities. The in-cohort faculty is the operator-network that already teaches the courses (Adam Hill, Cristobal Mondragon, Joshua Brown, Dave Menz, William Milliken, Ryan Hogue, the rest of the roster).</p>
+<p><strong>Built by AG1:</strong> Cohort landing page, Typeform application with scoring logic, scorecard-to-cohort routing rules, post-application email sequence (auto-confirm, manual review window, approval-or-routing email), alumni surface for the post-cohort runway. AG1 builds the surface, the application, the wiring, and the sequences. The cohort itself is delivered by the operator-network.</p>
+<p><strong>Day-by-day:</strong> Day 1-3 cohort name + price band lock + faculty confirmation. Day 4-7 landing copy v1 + Typeform live. Day 8-10 cohort Typeform live + landing surface live. Day 11-14 cohort first-cycle date locked.</p>
+<hr />
+<h3>Piece 04 - The buyer-tier segmented welcome flow</h3>
+<p><strong>Sits where:</strong> Webhook handler on the Academy purchase event + on the 10-Day Launch Plan opt-in + on the cohort application submit. Tag rules fire on the ESP. Four welcome sequences live in the ESP (one per buyer tier).</p>
+<p><strong>The gap it patches:</strong> Free-tier opt-ins, Academy members, cohort applicants, and cohort accepted all route into the same generic post-purchase / post-opt-in nurture today. The Academy member who pays the locked annual rate gets the same downstream as the free 10-Day Launch Plan opt-in. No buyer-tier segmentation observable on the public surface.</p>
+<p><strong>The fix:</strong> Webhook handler tags by SKU on the purchase event (free opt-in / Academy member / cohort applicant / cohort accepted). Forks the welcome sequence per tier. Day 30 free-tier opt-ins get the Academy invitation framed in the operator-to-operator register. Day 30 Academy members get the cohort application invite once they have completed at least one course track. Day 30 cohort alumni get the alumni-only surface. Day 30 cohort-application-rejected get a soft route back to the Academy at the membership tier.</p>
+<p><strong>Built by AG1:</strong> Webhook handler on the Academy ESP (or Webhook + Zapier + ESP if Webhook native is not available). Email-system tags per buyer tier. Welcome templates per tier (4-6 emails each, in the operator-to-operator register). Content-origin tagging so the YouTube end-screen and IG link-in-bio surface knows which entry produced the lead.</p>
+<p><strong>Day-by-day:</strong> Day 1-3 welcome flow tier map. Day 4-7 sequences drafted per tier + webhook scaffolded. Day 8-10 webhook live. Day 11-14 segmented welcome sequences loaded + content-origin tagging live.</p>
+<hr />
+<h2>Day-by-day install map (14-day floor)</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Build</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Day 1-3</td>
+<td>Brand voice calibration off the YouTube channel. Scorecard question logic. Cohort name + price band lock. Welcome flow tier map. VSL script v1.</td>
+<td>AG1 + UpFlip team (price band lock)</td>
+</tr>
+<tr>
+<td>Day 4-7</td>
+<td>VSL film day. Scorecard live on staging. Cohort landing copy v1. Welcome sequences drafted per tier. Webhook scaffolded.</td>
+<td>AG1 + Sergei or Ryan (VSL record day)</td>
+</tr>
+<tr>
+<td>Day 8-10</td>
+<td>VSL embeds live on upflip.com hero + Academy join card. Scorecard public. Cohort Typeform live. Opt-in landings live.</td>
+<td>AG1</td>
+</tr>
+<tr>
+<td>Day 11-14</td>
+<td>Segmented welcome sequences loaded per buyer tier. Content-origin tagging live. Full funnel walkthrough. Cohort first-cycle date locked.</td>
+<td>AG1 + UpFlip team (first-cycle date)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sergei's only required time:</strong> VSL record day + cohort first-cycle confirmation. Everything else is parallel-built by AG1.</p>
+<hr />
+<h2>What stays untouched (the moat)</h2>
+<ul>
+<li>The 30+ niche business programs stay where they are, taught by the same operators</li>
+<li>The UpFlip Academy stays at the locked annual rate</li>
+<li>The 10-Day Launch Plan stays as the top-of-funnel free opt-in</li>
+<li>The YouTube interview cadence stays in place</li>
+<li>The 188+ podcast episode catalog stays in place</li>
+<li>The Instagram short-form clip cadence stays in place</li>
+<li>The LinkedIn brand-account presence stays in place</li>
+<li>The operator-network (Adam Hill, Cristobal Mondragon, Joshua Brown, Dave Menz, William Milliken, Ryan Hogue, the rest) stays the in-course faculty - the cohort tier monetises the same network at a higher margin</li>
+</ul>
+<p>The audience, the brand, the operators, and the course catalog are the moat. The four pieces let the moat compound on top of higher-margin tiers and a routed upstream.</p>
+<hr />
+<h2>Post-install funnel surface map</h2>
+<table>
+<thead>
+<tr>
+<th>Surface</th>
+<th>Function (post-install)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>upflip.com homepage hero</td>
+<td>5-7 minute VSL in the operator-to-operator register</td>
+</tr>
+<tr>
+<td>upflip.com/scorecard</td>
+<td>90-second readiness scorecard with email capture and routing</td>
+</tr>
+<tr>
+<td>upflip.com Academy join card</td>
+<td>Tagged by scorecard band on entry; segmented welcome flow on join</td>
+</tr>
+<tr>
+<td>upflip.com/cohort</td>
+<td>Operator Cohort application landing + Typeform</td>
+</tr>
+<tr>
+<td>10-Day Launch Plan opt-in</td>
+<td>Tagged by niche + readiness band; routed welcome flow per tag</td>
+</tr>
+<tr>
+<td>YouTube end-screens</td>
+<td>Route to scorecard short-link as first CTA, Academy as second</td>
+</tr>
+<tr>
+<td>IG link-in-bio</td>
+<td>Routes to scorecard surface</td>
+</tr>
+<tr>
+<td>Podcast show-notes</td>
+<td>First link is scorecard short-link</td>
+</tr>
+<tr>
+<td>Academy member email</td>
+<td>Day 30 cohort application invite (gated on first-course completion)</td>
+</tr>
+<tr>
+<td>Cohort applicant email</td>
+<td>Auto-confirm + manual review window + approval or Academy routing</td>
+</tr>
+<tr>
+<td>Cohort alumni surface</td>
+<td>Post-cohort runway: peer access, alumni-only mentorship slots</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>What this blueprint is NOT</h2>
+<ul>
+<li>Not a course rebuild. The 30+ niche programs stay where they are.</li>
+<li>Not a brand pivot. The operator-to-operator interview voice stays the lead surface.</li>
+<li>Not a re-platform. UpFlip's existing stack (Academy software, ESP, podcast distribution, YouTube channel) stays in place.</li>
+<li>Not a competitor to the existing operator-network. The cohort tier monetises the same network at a higher margin underneath the same brand.</li>
+</ul>
+<p>Read this blueprint alongside <a href="bottleneck-analysis.html">bottleneck-analysis</a> for the gap-by-gap rationale and <a href="copy-strategy.html">copy-strategy</a> for the locked voice across the four pieces.</p>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-18 &middot; Built for UpFlip</div>
+  </footer>
+</article>
+
+</body>
+</html>
